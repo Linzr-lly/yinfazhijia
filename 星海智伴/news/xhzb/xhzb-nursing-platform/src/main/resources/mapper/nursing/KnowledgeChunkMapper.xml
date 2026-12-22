@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xhzb.nursing.mapper.KnowledgeChunkMapper">
+
+    <resultMap type="com.xhzb.nursing.domain.KnowledgeChunk" id="KnowledgeChunkResult">
+        <result property="id"          column="id"           />
+        <result property="knowledgeId" column="knowledge_id" />
+        <result property="chunkIndex"  column="chunk_index"  />
+        <result property="title"       column="title"        />
+        <result property="category"    column="category"     />
+        <result property="source"      column="source"       />
+        <result property="content"     column="content"      />
+        <result property="createTime"  column="create_time"  />
+        <result property="score"       column="score"        />
+    </resultMap>
+
+    <sql id="selectKnowledgeChunkVo">
+        select id, knowledge_id, chunk_index, title, category, source, content, create_time
+        from knowledge_chunk
+    </sql>
+
+    <insert id="batchInsert">
+        insert into knowledge_chunk (id, knowledge_id, chunk_index, title, category, source, content, create_time)
+        values
+        <foreach collection="list" item="item" separator=",">
+            (#{item.id}, #{item.knowledgeId}, #{item.chunkIndex}, #{item.title}, #{item.category}, #{item.source}, #{item.content}, #{item.createTime})
+        </foreach>
+    </insert>
+
+    <delete id="deleteByKnowledgeId">
+        delete from knowledge_chunk where knowledge_id = #{knowledgeId}
+    </delete>
+
+    <delete id="deleteByKnowledgeIds">
+        delete from knowledge_chunk where knowledge_id in
+        <foreach item="id" collection="ids" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+
+    <select id="selectByKnowledgeId" resultMap="KnowledgeChunkResult">
+        <include refid="selectKnowledgeChunkVo"/>
+        where knowledge_id = #{knowledgeId}
+        order by chunk_index asc
+    </select>
+
+    <select id="searchByKeywords" resultMap="KnowledgeChunkResult">
+        select id, knowledge_id, chunk_index, title, category, source, content, create_time,
+               MATCH(content, title) AGAINST (#{query} IN NATURAL LANGUAGE MODE) as score
+        from knowledge_chunk
+        where MATCH(content, title) AGAINST (#{query} IN NATURAL LANGUAGE MODE)
+        order by score desc
+        limit #{limit}
+    </select>
+
+</mapper>

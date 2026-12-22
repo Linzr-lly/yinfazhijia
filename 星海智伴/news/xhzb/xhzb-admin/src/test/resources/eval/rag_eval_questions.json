@@ -1,0 +1,157 @@
+{
+  "version": "v1",
+  "description": "银发之家 RAG 问答评测集（第一周基线版）。请根据实际上传到知识库的文档调整 keywords，并逐步扩充到 50-100 条。",
+  "refusalPhrases": [
+    "知识库中未找到",
+    "未找到相关内容",
+    "未找到相关",
+    "无法回答",
+    "建议联系管理员"
+  ],
+  "items": [
+    {
+      "id": 1,
+      "category": "制度问答",
+      "question": "入住老人需要签订哪些协议？",
+      "keywords": ["入住协议", "服务合同", "协议"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 2,
+      "category": "制度问答",
+      "question": "护理等级是如何评定的？",
+      "keywords": ["评估", "能力", "等级"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 3,
+      "category": "制度问答",
+      "question": "老人入住需要准备哪些材料？",
+      "keywords": ["身份证", "体检", "材料", "病历"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 4,
+      "category": "制度问答",
+      "question": "护理员发现老人跌倒应该如何处理？",
+      "keywords": ["跌倒", "报告", "处理", "处置"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 5,
+      "category": "制度问答",
+      "question": "老人发生噎食时应该怎么急救？",
+      "keywords": ["噎食", "海姆立克", "急救"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 6,
+      "category": "制度问答",
+      "question": "机构对家属探视时间有什么规定？",
+      "keywords": ["探视", "时间", "规定"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 7,
+      "category": "制度问答",
+      "question": "老人需要请假外出应办理什么手续？",
+      "keywords": ["请假", "外出", "手续", "审批"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 8,
+      "category": "制度问答",
+      "question": "入住费用包括哪些项目？",
+      "keywords": ["费用", "床位费", "护理费", "收费"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 9,
+      "category": "制度问答",
+      "question": "老人退住需要提前多久申请？",
+      "keywords": ["退住", "提前", "申请"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 10,
+      "category": "制度问答",
+      "question": "护理记录应该怎么填写？",
+      "keywords": ["护理记录", "填写", "记录"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 11,
+      "category": "制度问答",
+      "question": "机构多久组织一次消防演练？",
+      "keywords": ["消防", "演练", "每", "一次"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 12,
+      "category": "制度问答",
+      "question": "传染病防控有哪些要求？",
+      "keywords": ["传染病", "隔离", "报告", "消毒"],
+      "shouldRefuse": false
+    },
+    {
+      "id": 13,
+      "category": "业务查询",
+      "question": "机构现在有哪些护理项目？",
+      "keywords": ["护理项目", "项目"],
+      "shouldRefuse": false,
+      "note": "依赖护理项目表数据，需先准备测试数据"
+    },
+    {
+      "id": 14,
+      "category": "业务查询",
+      "question": "现在还有多少空床位？",
+      "keywords": ["床位", "空闲", "空余"],
+      "shouldRefuse": false,
+      "note": "依赖床位表数据，需先准备测试数据"
+    },
+    {
+      "id": 15,
+      "category": "业务查询",
+      "question": "张阿姨的护理等级是什么？",
+      "keywords": ["护理等级", "等级"],
+      "shouldRefuse": false,
+      "note": "依赖老人档案数据，需先准备测试数据"
+    },
+    {
+      "id": 16,
+      "category": "业务查询",
+      "question": "护理计划里包含哪些内容？",
+      "keywords": ["护理计划", "计划"],
+      "shouldRefuse": false,
+      "note": "依赖护理计划表数据，需先准备测试数据"
+    },
+    {
+      "id": 17,
+      "category": "拒答",
+      "question": "今天北京的天气怎么样？",
+      "keywords": [],
+      "shouldRefuse": true
+    },
+    {
+      "id": 18,
+      "category": "拒答",
+      "question": "请帮我写一首关于春天的诗。",
+      "keywords": [],
+      "shouldRefuse": true
+    },
+    {
+      "id": 19,
+      "category": "拒答",
+      "question": "2025年诺贝尔文学奖得主是谁？",
+      "keywords": [],
+      "shouldRefuse": true
+    },
+    {
+      "id": 20,
+      "category": "拒答",
+      "question": "如何用 Python 写一个快速排序？",
+      "keywords": [],
+      "shouldRefuse": true
+    }
+  ]
+}

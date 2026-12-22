@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xhzb.nursing.mapper.MemberUserMapper">
+
+    <!-- 查询当前家属绑定的老人列表 -->
+    <select id="selectMyElderList" resultType="com.xhzb.nursing.domain.vo.FamilyElderVo">
+        select fme.id            as id,
+               fme.family_member_id as familyMemberId,
+               fme.elder_id      as elderId,
+               e.name            as elderName
+        from family_member_elder fme
+        inner join elder e on e.id = fme.elder_id
+        where fme.family_member_id = #{memberId}
+        order by fme.id
+    </select>
+
+    <!-- 分页查询当前家属绑定的老人详情（床位、房型、随身设备） -->
+    <select id="selectFamilyElderPage" resultType="com.xhzb.nursing.domain.vo.FamilyElderDetailVo">
+        select fme.id          as mid,
+               fme.remark      as mremark,
+               e.id            as elder_id,
+               e.name          as name,
+               e.image         as image,
+               e.bed_number    as bed_number,
+               r.type_name     as type_name,
+               d.iot_id        as iot_id,
+               d.device_name   as device_name,
+               d.product_key   as product_key
+        from family_member_elder fme
+        inner join elder e on e.id = fme.elder_id
+        left join bed b on b.bed_number = e.bed_number
+        left join room r on r.id = b.room_id
+        left join (
+            select binding_location, min(id) as device_id
+            from device
+            where location_type = 0
+            group by binding_location
+        ) dm on dm.binding_location = e.name
+        left join device d on d.id = dm.device_id
+        where fme.family_member_id = #{memberId}
+        order by fme.id
+    </select>
+
+    <!-- 按小时统计某天的设备指标数据 -->
+    <select id="selectDeviceDataListByDay" resultType="com.xhzb.nursing.domain.vo.DeviceDataPointVo">
+        select DATE_FORMAT(alarm_time, '%H:00') as date_time,
+               round(avg(cast(data_value as decimal(10, 2))), 2) as data_value
+        from device_data
+        where iot_id = #{iotId}
+          and function_id = #{functionId}
+          and data_value is not null
+          and data_value != ''
+          and alarm_time &gt;= #{startTime}
+          and alarm_time &lt; #{endTime}
+        group by DATE_FORMAT(alarm_time, '%H:00')
+        order by min(alarm_time)
+    </select>
+
+    <!-- 按天统计一周的设备指标数据 -->
+    <select id="selectDeviceDataListByWeek" resultType="com.xhzb.nursing.domain.vo.DeviceDataPointVo">
+        select DATE_FORMAT(alarm_time, '%m.%d') as date_time,
+               round(avg(cast(data_value as decimal(10, 2))), 2) as data_value
+        from device_data
+        where iot_id = #{iotId}
+          and function_id = #{functionId}
+          and data_value is not null
+          and data_value != ''
+          and alarm_time &gt;= #{startTime}
+          and alarm_time &lt; #{endTime}
+        group by DATE_FORMAT(alarm_time, '%m.%d')
+        order by min(alarm_time)
+    </select>
+</mapper>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xhzb.nursing.mapper.DeviceMapper">
+
+    <!-- 查询设备列表 -->
+    <select id="selectDeviceList" parameterType="Device" resultType="Device">
+        select id,
+               iot_id,
+               secret,
+               binding_location,
+               location_type,
+               physical_location_type,
+               device_name,
+               product_key,
+               product_name,
+               device_description,
+               have_entrance_guard,
+               node_id,
+               create_time,
+               update_time,
+               create_by,
+               update_by,
+               remark
+        from device
+        <where>
+            <if test="iotId != null and iotId != ''">
+                and iot_id = #{iotId}
+            </if>
+            <if test="bindingLocation != null and bindingLocation != ''">
+                and binding_location = #{bindingLocation}
+            </if>
+            <if test="locationType != null">
+                and location_type = #{locationType}
+            </if>
+            <if test="physicalLocationType != null">
+                and physical_location_type = #{physicalLocationType}
+            </if>
+            <if test="deviceName != null and deviceName != ''">
+                and device_name like concat('%', #{deviceName}, '%')
+            </if>
+            <if test="productKey != null and productKey != ''">
+                and product_key = #{productKey}
+            </if>
+            <if test="productName != null and productName != ''">
+                and product_name = #{productName}
+            </if>
+        </where>
+        order by id
+    </select>
+</mapper>

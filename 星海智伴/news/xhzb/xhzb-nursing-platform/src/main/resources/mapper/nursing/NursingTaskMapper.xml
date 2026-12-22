@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xhzb.nursing.mapper.NursingTaskMapper">
+
+    <!-- 查询护理任务列表 -->
+    <select id="selectNursingTaskList" parameterType="com.xhzb.nursing.domain.dto.NursingTaskQueryDto"
+            resultType="com.xhzb.nursing.domain.vo.NursingTaskVo">
+        select t.create_time,
+               t.id,
+               t.nursing_id,
+               t.project_id,
+               t.project_name,
+               t.elder_id,
+               t.elder_name,
+               t.bed_number,
+               t.estimated_server_time,
+               t.status
+        from nursing_task t
+        <where>
+            <if test="elderName != null and elderName != ''">
+                and t.elder_name like concat('%', #{elderName}, '%')
+            </if>
+            <if test="nurseId != null">
+                and find_in_set(#{nurseId}, t.nursing_id)
+            </if>
+            <if test="projectId != null">
+                and t.project_id = #{projectId}
+            </if>
+            <if test="status != null">
+                and t.status = #{status}
+            </if>
+            <if test="startTime != null and startTime != ''">
+                and t.estimated_server_time &gt;= #{startTime}
+            </if>
+            <if test="endTime != null and endTime != ''">
+                and t.estimated_server_time &lt;= #{endTime}
+            </if>
+        </where>
+        order by t.create_time desc, t.id desc
+    </select>
+
+    <!-- 查询护理任务详情，护理等级取老人当前有效的入住记录 -->
+    <select id="selectNursingTaskDetailById" parameterType="Long"
+            resultType="com.xhzb.nursing.domain.vo.NursingTaskDetailVo">
+        select t.*,
+               (select ci.nursing_level_name
+                from check_in ci
+                where ci.elder_id = t.elder_id
+                  and ci.status = 0
+                order by ci.id desc
+                limit 1) as nursing_level_name
+        from nursing_task t
+        where t.id = #{id}
+    </select>
+</mapper>
