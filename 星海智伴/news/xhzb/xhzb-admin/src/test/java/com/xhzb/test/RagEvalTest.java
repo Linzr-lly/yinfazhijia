@@ -49,6 +49,7 @@ public class RagEvalTest {
         root.path("refusalPhrases").forEach(node -> refusalPhrases.add(node.asText()));
 
         List<Map<String, Object>> details = new ArrayList<>();
+        Map<String, int[]> categoryStats = new LinkedHashMap<>();
         int answerableTotal = 0;
         int answerableHit = 0;
         int refusalTotal = 0;
@@ -99,11 +100,18 @@ public class RagEvalTest {
                 }
             }
 
+            int[] stat = categoryStats.computeIfAbsent(category, k -> new int[2]);
+            stat[0]++;
+            if (pass) {
+                stat[1]++;
+            }
+
             Map<String, Object> row = new LinkedHashMap<>();
             row.put("id", id);
             row.put("category", category);
             row.put("question", question);
             row.put("shouldRefuse", shouldRefuse);
+            row.put("expectedTool", item.path("expectedTool").asText(""));
             row.put("pass", pass);
             row.put("refused", refused);
             row.put("keywordHit", hit);
@@ -136,6 +144,16 @@ public class RagEvalTest {
         report.put("refusalRate", round4(refusalRate));
         report.put("passRate", round4(passRate));
         report.put("avgLatencyMs", round4(avgLatency));
+
+        Map<String, Object> categoryReport = new LinkedHashMap<>();
+        for (Map.Entry<String, int[]> entry : categoryStats.entrySet()) {
+            Map<String, Object> stat = new LinkedHashMap<>();
+            stat.put("total", entry.getValue()[0]);
+            stat.put("pass", entry.getValue()[1]);
+            stat.put("passRate", round4(entry.getValue()[0] == 0 ? 0 : (double) entry.getValue()[1] / entry.getValue()[0]));
+            categoryReport.put(entry.getKey(), stat);
+        }
+        report.put("categoryStats", categoryReport);
         report.put("details", details);
 
         Path out = Path.of("target", "rag-eval-report.json");
@@ -148,6 +166,9 @@ public class RagEvalTest {
         System.out.printf("拒答题正确率: %d/%d = %.2f%%%n", refusalCorrect, refusalTotal, refusalRate * 100);
         System.out.printf("总体通过率: %d/%d = %.2f%%%n", answerableHit + refusalCorrect, total, passRate * 100);
         System.out.printf("平均耗时: %.0f ms%n", avgLatency);
+        for (Map.Entry<String, Object> entry : categoryReport.entrySet()) {
+            System.out.println("分类统计: " + entry.getKey() + " -> " + entry.getValue());
+        }
         System.out.println("报告文件: " + out.toAbsolutePath());
     }
 

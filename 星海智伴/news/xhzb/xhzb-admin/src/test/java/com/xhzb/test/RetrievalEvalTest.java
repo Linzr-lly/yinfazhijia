@@ -51,7 +51,9 @@ public class RetrievalEvalTest {
         int hybridHit = 0;
 
         for (JsonNode item : root.path("items")) {
-            if (item.path("shouldRefuse").asBoolean(false)) {
+            // 检索评测只覆盖“制度问答”（知识库检索）；业务查询走工具调用，拒答题不属于检索命中评估
+            if (item.path("shouldRefuse").asBoolean(false)
+                    || !"制度问答".equals(item.path("category").asText())) {
                 continue;
             }
             int id = item.path("id").asInt();

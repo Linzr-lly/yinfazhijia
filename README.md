@@ -100,7 +100,15 @@ npm run dev
 | `RetrievalEvalTest` | 不调大模型，对比纯向量 / 纯关键词 / 混合检索命中率@3 | `xhzb-admin/target/retrieval-eval-report.json` |
 | `ToolEvalTest` | 不调大模型，校验老人/床位/护理计划三个工具返回 | `xhzb-admin/target/tool-eval-report.json` |
 
-评测集位于 `xhzb-admin/src/test/resources/eval/rag_eval_questions.json`，请按实际上传文档校准关键词并扩充。
+评测集位于 `xhzb-admin/src/test/resources/eval/rag_eval_questions.json`（**v2，60 条**：制度问答 36 / 业务查询 12 / 拒答 12），请按实际上传文档校准关键词。
+
+**压测**（流式接口 QPS / 首 token 延迟）：
+
+```bash
+python 星海智伴/毕设交付/压测/load_test.py --base-url http://localhost:8080 --token <登录token> --concurrency 5 --total 20
+```
+
+**示例知识库**：`星海智伴/毕设交付/示例知识库/银发之家养老护理制度手册.pdf`，上传后可直接用于演示与端到端评测。
 
 ## 文档
 
@@ -109,6 +117,9 @@ npm run dev
 - [第二周改造说明（混合检索 + 引用溯源）](星海智伴/毕设交付/第二周改造说明.md)
 - [本地环境说明](星海智伴/毕设交付/本地环境说明.md)
 - [第三周改造说明（Function Calling 业务工具）](星海智伴/毕设交付/第三周改造说明.md)
+- [第四周改造说明（评测、压测与答辩材料）](星海智伴/毕设交付/第四周改造说明.md)
+- [论文实验与图表（数据填写指南）](星海智伴/毕设交付/论文实验与图表.md)
+- [答辩提纲与讲稿](星海智伴/毕设交付/答辩提纲与讲稿.md)
 
 ## 版本规划
 
@@ -116,7 +127,7 @@ npm run dev
 |---|---|---|
 | v0.2.0 | 知识库工程化 + 混合检索 + 引用溯源 | ✅ 已完成 |
 | v0.3.0 | Agent 化：Function Calling 业务工具扩展 | ✅ 已完成 |
-| v0.4.0 | 评测扩充、压测与论文实验数据 | 📋 待开始 |
+| v0.4.0 | 评测集 v2、示例知识库、压测脚本、论文与答辩材料 | ✅ 已完成 |
 
 ## 说明
 
