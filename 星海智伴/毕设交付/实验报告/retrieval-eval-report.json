@@ -1,0 +1,371 @@
+{
+  "timestamp" : "2026-12-23T16:06:57.654660",
+  "answerableTotal" : 36,
+  "vectorHit@3" : 36,
+  "vectorHitRate@3" : 1.0,
+  "keywordHit@3" : 36,
+  "keywordHitRate@3" : 1.0,
+  "hybridHit@3" : 36,
+  "hybridHitRate@3" : 1.0,
+  "details" : [ {
+    "id" : 1,
+    "category" : "制度问答",
+    "question" : "入住老人需要签订哪些协议？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "cf648161-87da-48e1-b908-6b8efd26076a", "1235f9ea-30c7-497c-adc2-13943e97c3af" ],
+    "keywordTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "cf648161-87da-48e1-b908-6b8efd26076a", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ],
+    "hybridTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "cf648161-87da-48e1-b908-6b8efd26076a", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ]
+  }, {
+    "id" : 2,
+    "category" : "制度问答",
+    "question" : "办理入住需要准备哪些材料？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "cf648161-87da-48e1-b908-6b8efd26076a", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "keywordTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "cf648161-87da-48e1-b908-6b8efd26076a", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ],
+    "hybridTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "cf648161-87da-48e1-b908-6b8efd26076a", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ]
+  }, {
+    "id" : 3,
+    "category" : "制度问答",
+    "question" : "入住时是否需要提供紧急联系人信息？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "keywordTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "aea65700-548d-419d-83c7-428e84f5ee01", "cf648161-87da-48e1-b908-6b8efd26076a" ],
+    "hybridTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "aea65700-548d-419d-83c7-428e84f5ee01", "cf648161-87da-48e1-b908-6b8efd26076a" ]
+  }, {
+    "id" : 4,
+    "category" : "制度问答",
+    "question" : "护理等级评定主要评估哪些方面？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "aea65700-548d-419d-83c7-428e84f5ee01" ],
+    "keywordTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "hybridTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 5,
+    "category" : "制度问答",
+    "question" : "护理等级分为哪几个级别？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea" ],
+    "keywordTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "hybridTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea" ]
+  }, {
+    "id" : 6,
+    "category" : "制度问答",
+    "question" : "什么情况下会被评定为重度失能？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "keywordTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "aea65700-548d-419d-83c7-428e84f5ee01" ],
+    "hybridTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea" ]
+  }, {
+    "id" : 7,
+    "category" : "制度问答",
+    "question" : "护理等级会定期复评吗？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "keywordTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "hybridTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 8,
+    "category" : "制度问答",
+    "question" : "老人入住后可以调整护理等级吗？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "1235f9ea-30c7-497c-adc2-13943e97c3af" ],
+    "keywordTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "hybridTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 9,
+    "category" : "制度问答",
+    "question" : "护理记录应该怎么填写？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "7c71faff-9a16-4edb-8627-8de9824c769b", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "keywordTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "aea65700-548d-419d-83c7-428e84f5ee01", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "hybridTop3" : [ "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "aea65700-548d-419d-83c7-428e84f5ee01", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 10,
+    "category" : "制度问答",
+    "question" : "护理员发现老人跌倒应该如何处理？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "7c71faff-9a16-4edb-8627-8de9824c769b", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ],
+    "keywordTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "7c71faff-9a16-4edb-8627-8de9824c769b", "aea65700-548d-419d-83c7-428e84f5ee01" ],
+    "hybridTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "7c71faff-9a16-4edb-8627-8de9824c769b", "aea65700-548d-419d-83c7-428e84f5ee01" ]
+  }, {
+    "id" : 11,
+    "category" : "制度问答",
+    "question" : "老人发生噎食时应该怎么急救？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "aea65700-548d-419d-83c7-428e84f5ee01", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "keywordTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "aea65700-548d-419d-83c7-428e84f5ee01" ],
+    "hybridTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "aea65700-548d-419d-83c7-428e84f5ee01" ]
+  }, {
+    "id" : 12,
+    "category" : "制度问答",
+    "question" : "机构对家属探视时间有什么规定？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "7c71faff-9a16-4edb-8627-8de9824c769b", "1235f9ea-30c7-497c-adc2-13943e97c3af" ],
+    "keywordTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "hybridTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 13,
+    "category" : "制度问答",
+    "question" : "家属探视需要登记吗？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "7c71faff-9a16-4edb-8627-8de9824c769b", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "keywordTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "aea65700-548d-419d-83c7-428e84f5ee01" ],
+    "hybridTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "aea65700-548d-419d-83c7-428e84f5ee01" ]
+  }, {
+    "id" : 14,
+    "category" : "制度问答",
+    "question" : "老人请假外出需要办理什么手续？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "7c71faff-9a16-4edb-8627-8de9824c769b", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "keywordTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "aea65700-548d-419d-83c7-428e84f5ee01" ],
+    "hybridTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 15,
+    "category" : "制度问答",
+    "question" : "老人请假外出最长时间是多少？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "7c71faff-9a16-4edb-8627-8de9824c769b", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ],
+    "keywordTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "aea65700-548d-419d-83c7-428e84f5ee01" ],
+    "hybridTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 16,
+    "category" : "制度问答",
+    "question" : "入住费用包括哪些项目？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "cf648161-87da-48e1-b908-6b8efd26076a", "1235f9ea-30c7-497c-adc2-13943e97c3af" ],
+    "keywordTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "hybridTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ]
+  }, {
+    "id" : 17,
+    "category" : "制度问答",
+    "question" : "入住押金是多少？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "keywordTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ],
+    "hybridTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ]
+  }, {
+    "id" : 18,
+    "category" : "制度问答",
+    "question" : "退住需要提前多久申请？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "keywordTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "hybridTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 19,
+    "category" : "制度问答",
+    "question" : "退住时押金如何退还？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "7c71faff-9a16-4edb-8627-8de9824c769b", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "keywordTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "hybridTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 20,
+    "category" : "制度问答",
+    "question" : "机构多久组织一次消防演练？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "1235f9ea-30c7-497c-adc2-13943e97c3af", "7c71faff-9a16-4edb-8627-8de9824c769b", "cf648161-87da-48e1-b908-6b8efd26076a" ],
+    "keywordTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "1235f9ea-30c7-497c-adc2-13943e97c3af", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "hybridTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "1235f9ea-30c7-497c-adc2-13943e97c3af", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 21,
+    "category" : "制度问答",
+    "question" : "灭火器多久检查一次？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "cf648161-87da-48e1-b908-6b8efd26076a", "1235f9ea-30c7-497c-adc2-13943e97c3af" ],
+    "keywordTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "cf648161-87da-48e1-b908-6b8efd26076a" ],
+    "hybridTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea" ]
+  }, {
+    "id" : 22,
+    "category" : "制度问答",
+    "question" : "传染病防控有哪些要求？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "1235f9ea-30c7-497c-adc2-13943e97c3af", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "keywordTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "1235f9ea-30c7-497c-adc2-13943e97c3af", "cf648161-87da-48e1-b908-6b8efd26076a" ],
+    "hybridTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "1235f9ea-30c7-497c-adc2-13943e97c3af", "cf648161-87da-48e1-b908-6b8efd26076a" ]
+  }, {
+    "id" : 23,
+    "category" : "制度问答",
+    "question" : "发现老人出现发热症状应该怎么办？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "cf648161-87da-48e1-b908-6b8efd26076a" ],
+    "keywordTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "aea65700-548d-419d-83c7-428e84f5ee01" ],
+    "hybridTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ]
+  }, {
+    "id" : 24,
+    "category" : "制度问答",
+    "question" : "老人的药物如何管理？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea" ],
+    "keywordTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "cf648161-87da-48e1-b908-6b8efd26076a" ],
+    "hybridTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "aea65700-548d-419d-83c7-428e84f5ee01" ]
+  }, {
+    "id" : 25,
+    "category" : "制度问答",
+    "question" : "老人饮食有哪些特殊安排？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "aea65700-548d-419d-83c7-428e84f5ee01", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "keywordTop3" : [ "aea65700-548d-419d-83c7-428e84f5ee01", "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea" ],
+    "hybridTop3" : [ "aea65700-548d-419d-83c7-428e84f5ee01", "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea" ]
+  }, {
+    "id" : 26,
+    "category" : "制度问答",
+    "question" : "如何预防老人走失？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "cf648161-87da-48e1-b908-6b8efd26076a" ],
+    "keywordTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "aea65700-548d-419d-83c7-428e84f5ee01", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea" ],
+    "hybridTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "aea65700-548d-419d-83c7-428e84f5ee01" ]
+  }, {
+    "id" : 27,
+    "category" : "制度问答",
+    "question" : "老人走失后应该如何处理？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "keywordTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "aea65700-548d-419d-83c7-428e84f5ee01", "1235f9ea-30c7-497c-adc2-13943e97c3af" ],
+    "hybridTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "aea65700-548d-419d-83c7-428e84f5ee01", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea" ]
+  }, {
+    "id" : 28,
+    "category" : "制度问答",
+    "question" : "老人档案信息可以随意查阅吗？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "cf648161-87da-48e1-b908-6b8efd26076a", "7c71faff-9a16-4edb-8627-8de9824c769b", "aea65700-548d-419d-83c7-428e84f5ee01" ],
+    "keywordTop3" : [ "aea65700-548d-419d-83c7-428e84f5ee01", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "hybridTop3" : [ "aea65700-548d-419d-83c7-428e84f5ee01", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 29,
+    "category" : "制度问答",
+    "question" : "家属投诉多久能得到答复？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "1235f9ea-30c7-497c-adc2-13943e97c3af", "aea65700-548d-419d-83c7-428e84f5ee01", "cf648161-87da-48e1-b908-6b8efd26076a" ],
+    "keywordTop3" : [ "1235f9ea-30c7-497c-adc2-13943e97c3af", "aea65700-548d-419d-83c7-428e84f5ee01", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "hybridTop3" : [ "1235f9ea-30c7-497c-adc2-13943e97c3af", "aea65700-548d-419d-83c7-428e84f5ee01", "cf648161-87da-48e1-b908-6b8efd26076a" ]
+  }, {
+    "id" : 30,
+    "category" : "制度问答",
+    "question" : "新员工入职需要接受什么培训？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "1235f9ea-30c7-497c-adc2-13943e97c3af", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "aea65700-548d-419d-83c7-428e84f5ee01" ],
+    "keywordTop3" : [ "1235f9ea-30c7-497c-adc2-13943e97c3af", "cf648161-87da-48e1-b908-6b8efd26076a", "aea65700-548d-419d-83c7-428e84f5ee01" ],
+    "hybridTop3" : [ "1235f9ea-30c7-497c-adc2-13943e97c3af", "aea65700-548d-419d-83c7-428e84f5ee01", "cf648161-87da-48e1-b908-6b8efd26076a" ]
+  }, {
+    "id" : 31,
+    "category" : "制度问答",
+    "question" : "设备告警发生后多久需要响应？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "aea65700-548d-419d-83c7-428e84f5ee01", "1235f9ea-30c7-497c-adc2-13943e97c3af", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea" ],
+    "keywordTop3" : [ "aea65700-548d-419d-83c7-428e84f5ee01", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "0aaa077c-d914-46e6-8f8c-49a64dc10869" ],
+    "hybridTop3" : [ "aea65700-548d-419d-83c7-428e84f5ee01", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "1235f9ea-30c7-497c-adc2-13943e97c3af" ]
+  }, {
+    "id" : 32,
+    "category" : "制度问答",
+    "question" : "发生火灾时应该如何处置？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "7c71faff-9a16-4edb-8627-8de9824c769b", "1235f9ea-30c7-497c-adc2-13943e97c3af" ],
+    "keywordTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ],
+    "hybridTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ]
+  }, {
+    "id" : 33,
+    "category" : "制度问答",
+    "question" : "老人突发疾病怎么办？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "aea65700-548d-419d-83c7-428e84f5ee01", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "keywordTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "aea65700-548d-419d-83c7-428e84f5ee01", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "hybridTop3" : [ "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "aea65700-548d-419d-83c7-428e84f5ee01", "7c71faff-9a16-4edb-8627-8de9824c769b" ]
+  }, {
+    "id" : 34,
+    "category" : "制度问答",
+    "question" : "护理员可以代替医生调整用药吗？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "aea65700-548d-419d-83c7-428e84f5ee01", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea" ],
+    "keywordTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ],
+    "hybridTop3" : [ "7c71faff-9a16-4edb-8627-8de9824c769b", "8d55f0b1-6030-4ac3-bdbb-36f560e83bea", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ]
+  }, {
+    "id" : 35,
+    "category" : "制度问答",
+    "question" : "入住老人可以携带贵重物品吗？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "cf648161-87da-48e1-b908-6b8efd26076a", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "keywordTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "cf648161-87da-48e1-b908-6b8efd26076a" ],
+    "hybridTop3" : [ "0aaa077c-d914-46e6-8f8c-49a64dc10869", "cf648161-87da-48e1-b908-6b8efd26076a", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ]
+  }, {
+    "id" : 36,
+    "category" : "制度问答",
+    "question" : "机构对老人隐私保护有什么要求？",
+    "vectorHit" : true,
+    "keywordHit" : true,
+    "hybridHit" : true,
+    "vectorTop3" : [ "aea65700-548d-419d-83c7-428e84f5ee01", "0aaa077c-d914-46e6-8f8c-49a64dc10869", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "keywordTop3" : [ "aea65700-548d-419d-83c7-428e84f5ee01", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da", "7c71faff-9a16-4edb-8627-8de9824c769b" ],
+    "hybridTop3" : [ "aea65700-548d-419d-83c7-428e84f5ee01", "7c71faff-9a16-4edb-8627-8de9824c769b", "2e2d71d9-05e8-4cb9-8717-03cd11a5b2da" ]
+  } ]
+}

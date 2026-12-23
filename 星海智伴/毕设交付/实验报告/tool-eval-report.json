@@ -1,0 +1,63 @@
+{
+  "timestamp" : "2026-12-23T14:27:36.799965800",
+  "total" : 8,
+  "pass" : 8,
+  "passRate" : 1.0,
+  "details" : [ {
+    "tool" : "query_elder_tool",
+    "scenario" : "按姓名查询张阿姨",
+    "pass" : true,
+    "missingKeywords" : [ ],
+    "output" : "查询到 1 位老人档案：\n- 姓名：张阿姨（ID：9001），性别：女，状态：已入住，出生日期：1955-03-15，当前护理等级：二级护理等级，入住日期：2026-01-10，入住床位：101-1。",
+    "error" : null
+  }, {
+    "tool" : "query_elder_tool",
+    "scenario" : "按姓名查询李大爷",
+    "pass" : true,
+    "missingKeywords" : [ ],
+    "output" : "查询到 1 位老人档案：\n- 姓名：李大爷（ID：9002），性别：男，状态：已入住，出生日期：1948-11-20，当前护理等级：三级护理等级，入住日期：2026-02-01，入住床位：102-1。",
+    "error" : null
+  }, {
+    "tool" : "query_elder_tool",
+    "scenario" : "按ID查询王奶奶",
+    "pass" : true,
+    "missingKeywords" : [ ],
+    "output" : "查询到 1 位老人档案：\n- 姓名：王奶奶（ID：9003），性别：女，状态：已入住，出生日期：1950-09-08，当前护理等级：四级护理等级，入住日期：2026-03-05，入住床位：102-2。",
+    "error" : null
+  }, {
+    "tool" : "query_elder_tool",
+    "scenario" : "查询不存在的老人",
+    "pass" : true,
+    "missingKeywords" : [ ],
+    "output" : "未找到姓名或ID包含“不存在的人”的老人档案，请确认姓名是否正确。",
+    "error" : null
+  }, {
+    "tool" : "query_bed_tool",
+    "scenario" : "查询空闲床位",
+    "pass" : true,
+    "missingKeywords" : [ ],
+    "output" : "当前空闲床位共 81 张（仅列出前 10 张）：\n- 1楼 103房 103-1号床\n- 1楼 103房 103-2号床\n- 1楼 104房 104-1号床\n- 1楼 104房 104-2号床\n- 1楼 105房 105-1号床\n- 1楼 106房 106-1号床\n- 1楼 106房 106-2号床\n- 1楼 107房 107-1号床\n- 1楼 107房 107-2号床\n- 2楼 201房 201-1号床",
+    "error" : null
+  }, {
+    "tool" : "query_nursing_plan_tool",
+    "scenario" : "按护理等级查询二级护理",
+    "pass" : true,
+    "missingKeywords" : [ ],
+    "output" : "- 护理等级：二级护理等级，护理费用：1500.00元。\n  护理计划：二级护理计划\n  包含项目（共 4 项）：心理咨询（时间 16:26:36，每2月2次）、洗脚（时间 16:27:05，每3周3次）、衣物清洁（时间 16:27:14，每2周2次）、洗头（时间 16:28:20，每1周1次）",
+    "error" : null
+  }, {
+    "tool" : "query_nursing_plan_tool",
+    "scenario" : "按计划名称查询特级护理计划",
+    "pass" : true,
+    "missingKeywords" : [ ],
+    "output" : "-   护理计划：特级护理计划\n  包含项目（共 2 项）：助餐（时间 16:22:54，每3周3次）、助浴（时间 17:23:31，每3周3次）",
+    "error" : null
+  }, {
+    "tool" : "query_nursing_plan_tool",
+    "scenario" : "查询不存在的护理等级",
+    "pass" : true,
+    "missingKeywords" : [ ],
+    "output" : "未找到与“不存在的等级”匹配的护理等级或护理计划，请确认名称是否正确。",
+    "error" : null
+  } ]
+}

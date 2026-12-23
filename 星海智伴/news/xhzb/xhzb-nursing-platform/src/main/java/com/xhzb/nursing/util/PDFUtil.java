@@ -1,5 +1,6 @@
 package com.xhzb.nursing.util;
 
+import org.apache.pdfbox.Loader;
 import org.apache.pdfbox.pdmodel.PDDocument;
 import org.apache.pdfbox.text.PDFTextStripper;
 
@@ -15,8 +16,8 @@ public class PDFUtil {
 
 
         try {
-            // 加载PDF文档
-            document = PDDocument.load(inputStream);
+            // 加载PDF文档（PDFBox 3.x 使用 Loader.loadPDF）
+            document = Loader.loadPDF(inputStream.readAllBytes());
 
             // 创建一个PDFTextStripper实例来提取文本
             PDFTextStripper pdfStripper = new PDFTextStripper();

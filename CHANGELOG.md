@@ -2,6 +2,21 @@
 
 本项目遵循语义化版本（主版本.次版本.修订号），每次迭代对应毕业设计的一周改造计划。
 
+## [v0.4.1] - 2026-12-23
+
+### 实测与修复
+- 使用真实百炼 API 完成全量实测并归档报告到 `毕设交付/实验报告/`：
+  - `RetrievalEvalTest`：36/36（纯向量 / 关键词 / 混合均 100%，小语料天花板效应已注明）；
+  - `RagEvalTest`：首轮 57/60，修复 Prompt 冲突与关键词口径后 60/60，平均耗时 4379 ms；
+  - `ToolEvalTest`：8/8；
+  - 压测（并发 1/5/10，各 10 请求）：成功率 100%，QPS 0.173 / 0.670 / 1.204，TTFT 平均约 4.8–5.3 s。
+- 修复 PDFBox 版本不兼容：`pdfbox.version` 2.0.24 → 3.0.7，`PDFUtil` 改用 `Loader.loadPDF`。
+- 修复 `/ai/chat` 流式与非流式映射冲突：非流式接口迁移到 `/ai/chat/sync`。
+- 调整 System Prompt / RAG 模板：业务数据问题优先调用工具，参考资料为空不再直接拒答。
+- `AmqpClient` 增加 `xhzb.amqp.enabled` 开关，`application-dev.yml` 默认关闭本地 IoTDA AMQP。
+- 新增 `IngestSampleKnowledgeTest`（本地示例 PDF 直接入库），评测测试 mock OSS/AMQP 以便无云凭证运行。
+- 更新 `论文实验与图表.md` 回填真实数据与问题分析。
+
 ## [v0.4.0] - 2026-12-23
 
 ### 新增

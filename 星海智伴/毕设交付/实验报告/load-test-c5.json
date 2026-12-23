@@ -1,0 +1,118 @@
+{
+  "timestamp": "2026-12-23 16:24:23",
+  "baseUrl": "http://localhost:18080",
+  "questions": 48,
+  "summary": {
+    "total": 10,
+    "success": 10,
+    "failed": 0,
+    "successRate": 1.0,
+    "concurrency": 5,
+    "wallTimeSec": 14.92,
+    "qps": 0.67,
+    "ttftMs": {
+      "avg": 4807.8,
+      "p50": 4719.22,
+      "p95": 7941.82,
+      "p99": 7941.82
+    },
+    "totalMs": {
+      "avg": 5490.79,
+      "p50": 5302.93,
+      "p95": 8492.21,
+      "p99": 8492.21
+    }
+  },
+  "details": [
+    {
+      "prompt": "护理等级分为哪几个级别？",
+      "chatId": "load-1798014248-4-0",
+      "success": true,
+      "ttftMs": 3517.82,
+      "totalMs": 3994.71,
+      "bytes": 265,
+      "error": null
+    },
+    {
+      "prompt": "护理等级评定主要评估哪些方面？",
+      "chatId": "load-1798014248-3-0",
+      "success": true,
+      "ttftMs": 3826.38,
+      "totalMs": 4072.69,
+      "bytes": 146,
+      "error": null
+    },
+    {
+      "prompt": "办理入住需要准备哪些材料？",
+      "chatId": "load-1798014248-1-0",
+      "success": true,
+      "ttftMs": 4770.85,
+      "totalMs": 5196.46,
+      "bytes": 264,
+      "error": null
+    },
+    {
+      "prompt": "入住时是否需要提供紧急联系人信息？",
+      "chatId": "load-1798014248-2-0",
+      "success": true,
+      "ttftMs": 4517.08,
+      "totalMs": 5302.93,
+      "bytes": 407,
+      "error": null
+    },
+    {
+      "prompt": "入住老人需要签订哪些协议？",
+      "chatId": "load-1798014248-0-0",
+      "success": true,
+      "ttftMs": 7941.82,
+      "totalMs": 8492.21,
+      "bytes": 322,
+      "error": null
+    },
+    {
+      "prompt": "什么情况下会被评定为重度失能？",
+      "chatId": "load-1798014248-4-1",
+      "success": true,
+      "ttftMs": 4354.28,
+      "totalMs": 5244.33,
+      "bytes": 443,
+      "error": null
+    },
+    {
+      "prompt": "护理等级会定期复评吗？",
+      "chatId": "load-1798014248-3-2",
+      "success": true,
+      "ttftMs": 4808.82,
+      "totalMs": 5417.43,
+      "bytes": 355,
+      "error": null
+    },
+    {
+      "prompt": "护理记录应该怎么填写？",
+      "chatId": "load-1798014248-2-4",
+      "success": true,
+      "ttftMs": 3859.19,
+      "totalMs": 4651.21,
+      "bytes": 379,
+      "error": null
+    },
+    {
+      "prompt": "老人入住后可以调整护理等级吗？",
+      "chatId": "load-1798014248-1-3",
+      "success": true,
+      "ttftMs": 4719.22,
+      "totalMs": 6110.77,
+      "bytes": 556,
+      "error": null
+    },
+    {
+      "prompt": "护理员发现老人跌倒应该如何处理？",
+      "chatId": "load-1798014248-0-5",
+      "success": true,
+      "ttftMs": 5762.58,
+      "totalMs": 6425.17,
+      "bytes": 377,
+      "error": null
+    }
+  ]
+}

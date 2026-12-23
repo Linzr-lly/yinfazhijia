@@ -1,13 +1,16 @@
 package com.xhzb.test;
 
+import com.aliyun.oss.OSS;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.xhzb.nursing.job.AmqpClient;
 import org.junit.jupiter.api.Test;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.memory.ChatMemory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.boot.test.mock.mockito.MockBean;
 import org.springframework.core.io.ClassPathResource;
 
 import java.io.InputStream;
@@ -36,6 +39,13 @@ public class RagEvalTest {
     @Autowired
     @Qualifier("chatClient")
     private ChatClient chatClient;
+
+    /** 评测不需要连接华为云 AMQP 与真实 OSS */
+    @MockBean
+    private AmqpClient amqpClient;
+
+    @MockBean
+    private OSS ossClient;
 
     @Test
     public void runRagEval() throws Exception {

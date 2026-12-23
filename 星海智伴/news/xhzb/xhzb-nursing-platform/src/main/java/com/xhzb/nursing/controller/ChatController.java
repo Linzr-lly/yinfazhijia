@@ -46,14 +46,15 @@ public class ChatController {
     private IRagRetrievalService ragRetrievalService;
 
     /**
-     * 对话接口 - 非流式输出
+     * 对话接口 - 非流式输出（与流式接口路径区分，避免 Spring MVC 映射冲突）
      * @param prompt
      * @return
      */
-    @RequestMapping("/chat")
+    @RequestMapping("/chat/sync")
     public String chat(String prompt) {
         return chatClient.prompt()
                 .user(prompt)
+                .advisors(a -> a.param(ChatMemory.CONVERSATION_ID, "sync-" + SecurityUtils.getUserId()))
                 .call()  // 阻塞效果
                 .content();
     }
