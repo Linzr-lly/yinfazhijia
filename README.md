@@ -9,8 +9,8 @@
 - **知识库工程化**：PDF 上传 → OSS → 解析切片（500 token）→ 先落库拿主键 → 切片注入 `knowledgeId / title / category / source / chunkIndex` 元数据 → 向量入库；删除按 `knowledgeId` 过滤清理，失败回滚，解决数据库与向量库一致性问题。
 - **混合检索**：向量召回（Redis Stack，topK=20）+ 关键词召回（MySQL FULLTEXT ngram，topK=20）→ RRF 融合 → 规则重排（RRF 归一化 + 查询词覆盖率 + 向量相似度）→ topK=3。
 - **可溯源问答**：自定义 `RagAdvisor` 按 `[1][2]` 编号注入参考资料，Prompt 约束“仅依据资料回答、无依据拒答”；回答下方展示可展开的参考资料原文片段。
-- **业务工具**：Function Calling 查询护理项目（后续版本扩展老人档案、床位、护理计划等工具）。
-- **评测体系**：自建评测集（制度问答 / 业务查询 / 拒答），提供答案评测与检索消融评测（纯向量 vs 纯关键词 vs 混合检索）。
+- **业务工具（Function Calling）**：`find_project_tool`（护理项目）、`query_elder_tool`（老人档案/护理等级）、`query_bed_tool`（空闲床位）、`query_nursing_plan_tool`（护理计划明细），模型自动判断调用。
+- **评测体系**：自建评测集（制度问答 / 业务查询 / 拒答），提供答案评测、检索消融评测（纯向量 vs 纯关键词 vs 混合检索）与工具评测。
 
 ## 技术栈
 
@@ -55,6 +55,8 @@
 mysql -u root -p -e "CREATE DATABASE IF NOT EXISTS xhzb DEFAULT CHARSET utf8mb4;"
 mysql -u root -p xhzb < 星海智伴/news/xhzb/sql/xhzb.sql
 mysql -u root -p xhzb < 星海智伴/news/xhzb/sql/knowledge_chunk.sql
+# 可选：演示/评测用虚构老人与入住数据（张阿姨、李大爷、王奶奶）
+mysql -u root -p xhzb < 星海智伴/news/xhzb/sql/demo_data.sql
 ```
 
 ### 3. 配置环境变量
@@ -96,6 +98,7 @@ npm run dev
 |---|---|---|
 | `RagEvalTest` | 调完整 RAG + 工具链路，统计答案命中率、拒答率、平均耗时 | `xhzb-admin/target/rag-eval-report.json` |
 | `RetrievalEvalTest` | 不调大模型，对比纯向量 / 纯关键词 / 混合检索命中率@3 | `xhzb-admin/target/retrieval-eval-report.json` |
+| `ToolEvalTest` | 不调大模型，校验老人/床位/护理计划三个工具返回 | `xhzb-admin/target/tool-eval-report.json` |
 
 评测集位于 `xhzb-admin/src/test/resources/eval/rag_eval_questions.json`，请按实际上传文档校准关键词并扩充。
 
@@ -105,13 +108,14 @@ npm run dev
 - [第一周改造说明（知识库工程化）](星海智伴/毕设交付/第一周改造说明.md)
 - [第二周改造说明（混合检索 + 引用溯源）](星海智伴/毕设交付/第二周改造说明.md)
 - [本地环境说明](星海智伴/毕设交付/本地环境说明.md)
+- [第三周改造说明（Function Calling 业务工具）](星海智伴/毕设交付/第三周改造说明.md)
 
 ## 版本规划
 
 | 版本 | 主题 | 状态 |
 |---|---|---|
 | v0.2.0 | 知识库工程化 + 混合检索 + 引用溯源 | ✅ 已完成 |
-| v0.3.0 | Agent 化：Function Calling 业务工具扩展 | 🚧 计划中 |
+| v0.3.0 | Agent 化：Function Calling 业务工具扩展 | ✅ 已完成 |
 | v0.4.0 | 评测扩充、压测与论文实验数据 | 📋 待开始 |
 
 ## 说明

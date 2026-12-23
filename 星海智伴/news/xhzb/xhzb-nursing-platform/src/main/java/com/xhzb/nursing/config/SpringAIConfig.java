@@ -5,6 +5,7 @@ import com.xhzb.nursing.constants.KnowledgeBaseConstants;
 import com.xhzb.nursing.constants.SystemConstants;
 import com.xhzb.nursing.service.IRagRetrievalService;
 import com.xhzb.nursing.tool.NursingProjectTool;
+import com.xhzb.nursing.tool.NursingQueryTools;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor;
@@ -44,10 +45,11 @@ public class SpringAIConfig {
      */
     @Bean
     public ChatClient chatClient(OpenAiChatModel openAiChatModel, NursingProjectTool nursingProjectTool,
-                                 ChatMemory chatMemory, IRagRetrievalService ragRetrievalService) {
+                                 NursingQueryTools nursingQueryTools, ChatMemory chatMemory,
+                                 IRagRetrievalService ragRetrievalService) {
         return ChatClient
                 .builder(openAiChatModel)
-                .defaultTools(nursingProjectTool)
+                .defaultTools(nursingProjectTool, nursingQueryTools)
                 .defaultSystem(SystemConstants.prompt)
                 .defaultAdvisors(new SimpleLoggerAdvisor(), MessageChatMemoryAdvisor.builder(chatMemory).build(),
                         // 自定义 RAG Advisor：混合检索（向量 + 关键词 + RRF + 重排）并注入带编号的参考资料
