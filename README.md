@@ -28,13 +28,13 @@
 .
 ├── README.md
 ├── CHANGELOG.md
-└── 星海智伴/
+└── 银发之家/
     ├── news/
-    │   ├── xhzb/                 # 后端（多模块 Maven 工程）
+    │   ├── yfzj/                 # 后端（多模块 Maven 工程）
     │   │   ├── xhzb-admin/       # 启动模块 + 配置 + 评测测试
     │   │   ├── xhzb-nursing-platform/  # 核心业务 + RAG 模块
     │   │   └── sql/              # 数据库脚本（xhzb.sql、knowledge_chunk.sql）
-    │   └── xhzb_ui/              # 前端（Vue3 + Vite）
+    │   └── yfzj_ui/              # 前端（Vue3 + Vite）
     ├── 毕设交付/                  # 开题报告、每周改造说明、本地环境说明
     └── 校招项目交付/              # 简历版 README、四周落地清单
 ```
@@ -53,10 +53,10 @@
 
 ```bash
 mysql -u root -p -e "CREATE DATABASE IF NOT EXISTS xhzb DEFAULT CHARSET utf8mb4;"
-mysql -u root -p xhzb < 星海智伴/news/xhzb/sql/xhzb.sql
-mysql -u root -p xhzb < 星海智伴/news/xhzb/sql/knowledge_chunk.sql
+mysql -u root -p xhzb < 银发之家/news/yfzj/sql/xhzb.sql
+mysql -u root -p xhzb < 银发之家/news/yfzj/sql/knowledge_chunk.sql
 # 可选：演示/评测用虚构老人与入住数据（张阿姨、李大爷、王奶奶）
-mysql -u root -p xhzb < 星海智伴/news/xhzb/sql/demo_data.sql
+mysql -u root -p xhzb < 银发之家/news/yfzj/sql/demo_data.sql
 ```
 
 ### 3. 配置环境变量
@@ -80,12 +80,12 @@ mysql -u root -p xhzb < 星海智伴/news/xhzb/sql/demo_data.sql
 
 ```bash
 # 后端
-cd 星海智伴/news/xhzb
+cd 银发之家/news/yfzj
 mvn -DskipTests clean package
 java -jar xhzb-admin/target/xhzb-admin.jar
 
 # 前端
-cd 星海智伴/news/xhzb_ui
+cd 银发之家/news/yfzj_ui
 npm install
 npm run dev
 ```
@@ -105,21 +105,21 @@ npm run dev
 **压测**（流式接口 QPS / 首 token 延迟）：
 
 ```bash
-python 星海智伴/毕设交付/压测/load_test.py --base-url http://localhost:8080 --token <登录token> --concurrency 5 --total 20
+python 银发之家/毕设交付/压测/load_test.py --base-url http://localhost:8080 --token <登录token> --concurrency 5 --total 20
 ```
 
-**示例知识库**：`星海智伴/毕设交付/示例知识库/银发之家养老护理制度手册.pdf`，上传后可直接用于演示与端到端评测。
+**示例知识库**：`银发之家/毕设交付/示例知识库/银发之家养老护理制度手册.pdf`，上传后可直接用于演示与端到端评测。
 
 ## 文档
 
-- [开题报告](星海智伴/毕设交付/开题报告.md)
-- [第一周改造说明（知识库工程化）](星海智伴/毕设交付/第一周改造说明.md)
-- [第二周改造说明（混合检索 + 引用溯源）](星海智伴/毕设交付/第二周改造说明.md)
-- [本地环境说明](星海智伴/毕设交付/本地环境说明.md)
-- [第三周改造说明（Function Calling 业务工具）](星海智伴/毕设交付/第三周改造说明.md)
-- [第四周改造说明（评测、压测与答辩材料）](星海智伴/毕设交付/第四周改造说明.md)
-- [论文实验与图表（数据填写指南）](星海智伴/毕设交付/论文实验与图表.md)
-- [答辩提纲与讲稿](星海智伴/毕设交付/答辩提纲与讲稿.md)
+- [开题报告](银发之家/毕设交付/开题报告.md)
+- [第一周改造说明（知识库工程化）](银发之家/毕设交付/第一周改造说明.md)
+- [第二周改造说明（混合检索 + 引用溯源）](银发之家/毕设交付/第二周改造说明.md)
+- [本地环境说明](银发之家/毕设交付/本地环境说明.md)
+- [第三周改造说明（Function Calling 业务工具）](银发之家/毕设交付/第三周改造说明.md)
+- [第四周改造说明（评测、压测与答辩材料）](银发之家/毕设交付/第四周改造说明.md)
+- [论文实验与图表（数据填写指南）](银发之家/毕设交付/论文实验与图表.md)
+- [答辩提纲与讲稿](银发之家/毕设交付/答辩提纲与讲稿.md)
 
 ## 版本规划
 

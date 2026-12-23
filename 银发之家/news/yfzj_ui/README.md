@@ -25,7 +25,7 @@
 ## 目录结构
 
 ```
-xhzb_ui/
+yfzj_ui/
 ├── public/                 # 静态资源
 ├── src/
 │   ├── api/               # API 接口

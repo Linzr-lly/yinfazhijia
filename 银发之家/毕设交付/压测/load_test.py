@@ -13,7 +13,7 @@
       --concurrency 5 --total 50
 
   # 指定问题文件（默认读取评测集里的制度问答）
-  python load_test.py --token xxx --questions ../news/xhzb/.../rag_eval_questions.json
+  python load_test.py --token xxx --questions ../news/yfzj/.../rag_eval_questions.json
 
   # 不带 token（若接口未开启鉴权）
   python load_test.py --base-url http://localhost:8080 --concurrency 2 --total 10
