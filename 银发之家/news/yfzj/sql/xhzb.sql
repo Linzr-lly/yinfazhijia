@@ -1368,7 +1368,7 @@ INSERT INTO `sys_menu` (`menu_id`, `menu_name`, `parent_id`, `order_num`, `path`
 	(2047, '报警规则', 2037, 1, 'alertRule', 'nursing/alertRule/index', NULL, '', 1, 0, 'C', '0', '0', NULL, 'nested', 'admin', '2024-08-29 06:56:48', '', NULL, ''),
 	(2048, '报警数据', 2037, 2, 'alertData', 'nursing/alertData/index', NULL, '', 1, 0, 'C', '0', '0', NULL, 'skill', 'admin', '2024-08-29 06:57:25', '', NULL, ''),
 	(2050, '智能床位', 2019, 3, 'smartBed', 'nursing/smartBed/index', NULL, '', 1, 0, 'C', '0', '0', NULL, 'example', 'admin', '2025-05-04 01:06:31', '', NULL, ''),
-	(2052, '星海智询', 0, 0, 'zhixun', NULL, NULL, '', 1, 0, 'M', '0', '0', '', 'icon_xhzx', 'admin', '2025-07-16 22:26:29', 'admin', '2026-03-10 11:02:23', ''),
+	(2052, '银发智询', 0, 0, 'zhixun', NULL, NULL, '', 1, 0, 'M', '0', '0', '', 'icon_xhzx', 'admin', '2025-07-16 22:26:29', 'admin', '2026-03-10 11:02:23', ''),
 	(2053, '小智', 2052, 1, 'xiaozhi', 'nursing/zhixun/index', NULL, '', 1, 0, 'C', '0', '0', '', 'drag', 'admin', '2025-07-16 22:27:41', 'admin', '2025-07-16 23:33:43', ''),
 	(2055, '知识库', 2052, 1, 'knowledgeBase', 'nursing/knowledgeBase/index', NULL, '', 1, 0, 'C', '0', '0', 'nursing:knowledgeBase:list', 'education', 'admin', '2025-07-21 23:06:50', 'admin', '2025-07-21 23:12:37', '知识库菜单'),
 	(2056, '知识库查询', 2055, 1, '#', '', NULL, '', 1, 0, 'F', '0', '0', 'nursing:knowledgeBase:query', '#', 'admin', '2025-07-21 23:06:50', '', NULL, ''),

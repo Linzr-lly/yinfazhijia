@@ -1,8 +1,8 @@
 export const LIGHT_CHART_COLORS = {
   textColor: 'rgba(0, 0, 0, 0.9)',
   placeholderColor: 'rgba(0, 0, 0, 0.35)',
-  borderColor: '#dcdcdc',
-  containerColor: '#fff'
+  borderColor: '#CBD1C5',
+  containerColor: '#FFFDF8'
 }
 
 export const DARK_CHART_COLORS = {
@@ -14,15 +14,16 @@ export const DARK_CHART_COLORS = {
 
 // /** 图表颜色 */
 export function getChartListColor(){
+  // 银发之家设计系统色板（VibeFather 养老社区模板 DESIGN 规范）
   const res = [
-    '#d7f1ed',
-    '#46CDBC',
-    '#00a870',
-    '#ebb105',
-    '#ed7b2f',
-    '#e34d59',
-    '#ed49b4',
-    '#834ec2'
+    '#DEE7D9', // 鼠尾草浅绿
+    '#183C34', // 常青深绿
+    '#52665D', // 柔松绿
+    '#E6B65C', // 暖蜜黄
+    '#984B34', // 陶土红
+    '#7E9B8A', // 中间绿
+    '#B98F4E', // 深蜜
+    '#A8BBAF'  // 浅松
   ]
   return res
 }

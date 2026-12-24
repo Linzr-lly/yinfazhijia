@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" width="44" height="44" role="img" aria-label="银发之家">
+  <rect x="4" y="4" width="36" height="36" rx="10" fill="#FFFDF8"/>
+  <path d="M12 34V23a10 10 0 0 1 20 0v11" fill="none" stroke="#183C34" stroke-width="3" stroke-linecap="round"/>
+  <path d="M12 34h20" fill="none" stroke="#183C34" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22 30c0-3.8 2.7-6.6 6.3-7-.3 4-2.8 6.8-6.3 7z" fill="#52665D"/>
+  <path d="M22 30c0-3.8-2.7-6.6-6.3-7 .3 4 2.8 6.8 6.3 7z" fill="#183C34"/>
+</svg>

@@ -1,0 +1,418 @@
+/**
+ * 银发之家 · 养老社区设计系统（来源：VibeFather「养老社区网站」模板 DESIGN 规范）
+ * 仅覆盖视觉层：配色、字体层级、间距圆角、组件质感与动效时长。
+ * 不改动任何业务内容、路由与交互逻辑。
+ */
+
+/* ---------- 自托管中文字体（本机 Noto 子集，无 CDN） ---------- */
+@font-face {
+  font-family: 'YFZJ Serif';
+  src: url('../fonts/noto-serif-sc-subset.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'YFZJ Sans';
+  src: url('../fonts/noto-sans-sc-subset.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  /* 设计令牌 */
+  --yfzj-ivory: #f7f3ea;
+  --yfzj-paper: #fffdf8;
+  --yfzj-evergreen: #183c34;
+  --yfzj-pine: #52665d;
+  --yfzj-sage: #dee7d9;
+  --yfzj-clay: #984b34;
+  --yfzj-honey: #e6b65c;
+  --yfzj-linen: #cbd1c5;
+
+  --yfzj-radius-panel: 20px;
+  --yfzj-radius-card: 14px;
+  --yfzj-radius-input: 14px;
+  --yfzj-motion: 200ms;
+
+  --yfzj-font-display: 'YFZJ Serif', 'Songti SC', 'Source Han Serif SC', serif;
+  --yfzj-font-body: 'YFZJ Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
+    Helvetica, Arial, sans-serif;
+
+  /* Element Plus 主色阶：常青深绿 */
+  --el-color-primary: #183c34;
+  --el-color-primary-light-3: #3d5b53;
+  --el-color-primary-light-5: #6b8179;
+  --el-color-primary-light-7: #a3b3ad;
+  --el-color-primary-light-8: #c1cdc8;
+  --el-color-primary-light-9: #dee7d9;
+  --el-color-primary-dark-2: #12302a;
+
+  --el-color-success: #4a7c59;
+  --el-color-warning: #b8862f;
+  --el-color-danger: #984b34;
+  --el-color-error: #984b34;
+  --el-color-info: #52665d;
+
+  --el-text-color-primary: #183c34;
+  --el-text-color-regular: #354b44;
+  --el-text-color-secondary: #52665d;
+  --el-text-color-placeholder: #8b9a93;
+
+  --el-border-color: #cbd1c5;
+  --el-border-color-light: #dde2d8;
+  --el-border-color-lighter: #e8ece3;
+  --el-border-color-extra-light: #f0f3ec;
+
+  --el-bg-color: #fffdf8;
+  --el-bg-color-page: #f7f3ea;
+  --el-bg-color-overlay: #fffdf8;
+  --el-fill-color-blank: #fffdf8;
+  --el-fill-color-light: #f3f1e8;
+  --el-fill-color-lighter: #f8f6ef;
+
+  --el-border-radius-base: 14px;
+  --el-border-radius-small: 10px;
+  --el-font-family: var(--yfzj-font-body);
+
+  --el-box-shadow-light: 0 1px 2px rgba(24, 60, 52, 0.05);
+  --el-box-shadow: 0 2px 8px rgba(24, 60, 52, 0.06);
+}
+
+/* ---------- 基础排版 ---------- */
+body {
+  font-family: var(--yfzj-font-body) !important;
+  background-color: var(--yfzj-ivory);
+  color: var(--yfzj-evergreen);
+}
+
+.app-container,
+.app-main {
+  background-color: var(--yfzj-ivory);
+}
+
+h1,
+h2,
+h3,
+.h1,
+.h2,
+.h3 {
+  font-family: var(--yfzj-font-display);
+  color: var(--yfzj-evergreen);
+  letter-spacing: -0.01em;
+}
+
+/* ---------- 顶栏与标签页 ---------- */
+.navbar {
+  background: var(--yfzj-paper) !important;
+  border-bottom: 1px solid var(--yfzj-linen);
+  box-shadow: none !important;
+  color: var(--yfzj-evergreen);
+
+  .right-menu .right-menu-item,
+  .breadcrumb-container,
+  .el-breadcrumb__inner,
+  .el-breadcrumb__separator {
+    color: var(--yfzj-pine) !important;
+  }
+  .right-menu .right-menu-item:hover {
+    background: var(--yfzj-sage) !important;
+  }
+}
+
+.tags-view-container {
+  background: var(--yfzj-paper) !important;
+  border-bottom: 1px solid var(--yfzj-linen) !important;
+  box-shadow: none !important;
+
+  .tags-view-item {
+    border: 1px solid var(--yfzj-linen) !important;
+    border-radius: 999px !important;
+    background: var(--yfzj-paper) !important;
+    color: var(--yfzj-pine) !important;
+    transition: background-color var(--yfzj-motion) ease, color var(--yfzj-motion) ease;
+
+    &.active {
+      background: var(--yfzj-evergreen) !important;
+      border-color: var(--yfzj-evergreen) !important;
+      color: var(--yfzj-paper) !important;
+      &::before {
+        background: var(--yfzj-honey) !important;
+      }
+    }
+  }
+  .contextmenu {
+    background: var(--yfzj-paper) !important;
+    border: 1px solid var(--yfzj-linen);
+    border-radius: var(--yfzj-radius-card);
+    li:hover {
+      background: var(--yfzj-sage) !important;
+    }
+  }
+}
+
+/* ---------- 侧边栏：常青深绿 ---------- */
+.sidebar-container {
+  background-color: var(--yfzj-evergreen) !important;
+  border-right: 1px solid rgba(255, 253, 248, 0.12);
+
+  .el-menu {
+    background-color: transparent !important;
+  }
+  .el-menu-item,
+  .el-sub-menu__title {
+    color: rgba(255, 253, 248, 0.82) !important;
+    background-color: transparent !important;
+    transition: background-color var(--yfzj-motion) ease, color var(--yfzj-motion) ease;
+
+    &:hover {
+      background-color: rgba(222, 231, 217, 0.14) !important;
+      color: #fffdf8 !important;
+    }
+  }
+  .el-menu-item.is-active {
+    background-color: var(--yfzj-sage) !important;
+    color: var(--yfzj-evergreen) !important;
+    font-weight: 700;
+    border-radius: var(--yfzj-radius-card);
+    margin-inline: 8px;
+    &::before {
+      display: none !important;
+    }
+  }
+  .nest-menu .el-sub-menu > .el-sub-menu__title,
+  .el-sub-menu .el-menu-item {
+    background-color: rgba(18, 48, 42, 0.55) !important;
+    &:hover {
+      background-color: rgba(222, 231, 217, 0.16) !important;
+    }
+  }
+  .el-sub-menu.is-active > .el-sub-menu__title {
+    color: var(--yfzj-honey) !important;
+  }
+  .svg-icon,
+  .sub-el-icon {
+    color: currentColor !important;
+  }
+}
+
+.sidebar-logo-container .sidebar-logo {
+  width: auto !important;
+  height: 34px !important;
+  margin-right: 0 !important;
+  vertical-align: middle;
+}
+.sidebar-logo-container .sidebar-logo--mark {
+  height: 32px !important;
+}
+
+.sidebar-logo-container {
+  background: var(--yfzj-evergreen) !important;
+  border-bottom: 1px solid rgba(255, 253, 248, 0.14);
+  .sidebar-title {
+    color: var(--yfzj-paper) !important;
+    font-family: var(--yfzj-font-display);
+    letter-spacing: 0.02em;
+  }
+}
+
+/* ---------- 卡片 / 面板 ---------- */
+.el-card {
+  background: var(--yfzj-paper) !important;
+  border: 1px solid var(--yfzj-linen) !important;
+  border-radius: var(--yfzj-radius-card) !important;
+  box-shadow: none !important;
+  transition: border-color var(--yfzj-motion) ease;
+
+  .el-card__header {
+    border-bottom: 1px solid var(--yfzj-linen) !important;
+    font-weight: 700;
+    color: var(--yfzj-evergreen);
+  }
+}
+
+.el-dialog,
+.el-drawer,
+.el-message-box {
+  background: var(--yfzj-paper) !important;
+  border-radius: var(--yfzj-radius-panel) !important;
+  border: 1px solid var(--yfzj-linen);
+}
+.el-dialog__title,
+.el-message-box__title {
+  font-family: var(--yfzj-font-display);
+  color: var(--yfzj-evergreen);
+}
+
+/* ---------- 表格 ---------- */
+.el-table {
+  --el-table-border-color: var(--yfzj-linen);
+  --el-table-header-bg-color: var(--yfzj-sage);
+  --el-table-header-text-color: var(--yfzj-evergreen);
+  --el-table-row-hover-bg-color: #f1f5ee;
+  --el-table-bg-color: var(--yfzj-paper);
+  --el-table-tr-bg-color: var(--yfzj-paper);
+  border-radius: var(--yfzj-radius-card);
+
+  th.el-table__cell {
+    font-weight: 700;
+  }
+}
+
+.el-pagination {
+  .el-pager li,
+  button {
+    border-radius: 10px !important;
+  }
+  .el-pager li.is-active {
+    background: var(--yfzj-evergreen) !important;
+    color: var(--yfzj-paper) !important;
+  }
+}
+
+/* ---------- 表单控件 ---------- */
+.el-input__wrapper,
+.el-textarea__inner,
+.el-select__wrapper {
+  background: var(--yfzj-paper) !important;
+  border-radius: var(--yfzj-radius-input) !important;
+  box-shadow: 0 0 0 1px var(--yfzj-linen) inset !important;
+  transition: box-shadow var(--yfzj-motion) ease;
+
+  &.is-focus,
+  &:focus-within {
+    box-shadow: 0 0 0 1px var(--yfzj-evergreen) inset, 0 0 0 3px rgba(230, 182, 92, 0.55) !important;
+  }
+}
+
+.el-button {
+  border-radius: var(--yfzj-radius-card) !important;
+  font-weight: 700;
+  transition: background-color var(--yfzj-motion) ease, border-color var(--yfzj-motion) ease,
+    color var(--yfzj-motion) ease;
+}
+.el-button--primary {
+  --el-button-bg-color: var(--yfzj-evergreen);
+  --el-button-border-color: var(--yfzj-evergreen);
+  --el-button-hover-bg-color: #12302a;
+  --el-button-hover-border-color: #12302a;
+  --el-button-text-color: var(--yfzj-paper);
+}
+.el-button--default {
+  --el-button-bg-color: var(--yfzj-paper);
+  --el-button-border-color: var(--yfzj-linen);
+  --el-button-text-color: var(--yfzj-evergreen);
+  --el-button-hover-bg-color: var(--yfzj-sage);
+  --el-button-hover-border-color: var(--yfzj-linen);
+  --el-button-hover-text-color: var(--yfzj-evergreen);
+}
+
+.el-tag {
+  border-radius: 999px;
+  font-weight: 700;
+}
+.el-tag--success,
+.el-tag--primary {
+  background: var(--yfzj-sage) !important;
+  border-color: var(--yfzj-sage) !important;
+  color: var(--yfzj-evergreen) !important;
+}
+
+/* 醒目焦点环 */
+.el-button:focus-visible,
+.el-input__inner:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--yfzj-evergreen);
+  outline-offset: 2px;
+}
+
+/* ---------- 登录页 ---------- */
+.login {
+  background-color: var(--yfzj-ivory);
+  background-image: linear-gradient(
+      rgba(247, 243, 234, 0.72),
+      rgba(247, 243, 234, 0.72)
+    ),
+    url('../images/background-courtyard.webp') !important;
+  background-size: cover;
+  background-position: center;
+
+  .title {
+    font-family: var(--yfzj-font-display);
+    color: var(--yfzj-evergreen) !important;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+  .login-form {
+    background: var(--yfzj-paper) !important;
+    border: 1px solid var(--yfzj-linen);
+    border-radius: var(--yfzj-radius-panel) !important;
+    box-shadow: 0 8px 32px rgba(24, 60, 52, 0.12);
+    padding: 32px 28px 12px !important;
+  }
+  .el-login-footer {
+    color: var(--yfzj-pine) !important;
+  }
+  .login-tip {
+    color: var(--yfzj-pine) !important;
+  }
+}
+
+/* ---------- 小智对话页 ---------- */
+.chat-main {
+  background: var(--yfzj-paper) !important;
+  border: 1px solid var(--yfzj-linen);
+  border-radius: var(--yfzj-radius-panel) !important;
+}
+
+/* 用户气泡：鼠尾草浅绿；AI 气泡：暖纸白 */
+.chat-main [class*='user'] [class*='content'],
+.chat-main .user-message {
+  background: var(--yfzj-sage) !important;
+  color: var(--yfzj-evergreen) !important;
+}
+
+.chat-main [class*='send'],
+.chat-main button[class*='send'] {
+  background: var(--yfzj-evergreen) !important;
+  border-radius: var(--yfzj-radius-card) !important;
+  color: var(--yfzj-paper) !important;
+  transition: background-color var(--yfzj-motion) ease;
+  &:disabled {
+    background: var(--yfzj-linen) !important;
+    color: var(--yfzj-pine) !important;
+  }
+}
+
+/* ---------- 首页常用功能图标：降低饱和以贴合暖色调 ---------- */
+.home-wrapper .useList span[class$='Icon'] {
+  filter: saturate(0.32) contrast(0.95);
+  border-radius: 12px;
+  transition: filter var(--yfzj-motion) ease;
+}
+.home-wrapper .useList a:hover span[class$='Icon'] {
+  filter: saturate(0.6) contrast(1);
+}
+.home-wrapper .useList p {
+  color: var(--yfzj-pine);
+  font-weight: 700;
+}
+
+/* ---------- 首页数据卡 ---------- */
+.el-statistic__head,
+.statistic-title {
+  color: var(--yfzj-pine) !important;
+}
+.el-statistic__content {
+  font-family: var(--yfzj-font-display);
+  color: var(--yfzj-evergreen) !important;
+}
+
+/* ---------- 减弱动效 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

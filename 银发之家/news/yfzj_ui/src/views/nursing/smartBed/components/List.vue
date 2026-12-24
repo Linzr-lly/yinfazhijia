@@ -451,7 +451,7 @@ const timestampToTime = (timestamp) => {
               margin-right: 10px;
             }
             span:nth-child(1) {
-              color: #008d71;
+              color: #984B34;
               background-color: #e5f4f2;
             }
             span:nth-child(2) {

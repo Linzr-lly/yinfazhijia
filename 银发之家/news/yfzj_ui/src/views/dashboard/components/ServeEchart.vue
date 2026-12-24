@@ -54,7 +54,7 @@ const setOption = () => {
   nextTick(() => {
     setTimeout(() => {
       option = {
-        color: ['#00B8A0'],
+        color: ['#183C34'],
         tooltip: {
           trigger: 'axis',
           formatter(params) {
@@ -77,7 +77,7 @@ const setOption = () => {
         right: '20px',
         top: '0',
         textStyle: {
-          color: '#595959',
+          color: '#52665D',
         },
       },
         xAxis: {
@@ -85,24 +85,24 @@ const setOption = () => {
           data: baseTime.value,
           boundaryGap: false,
           axisLabel: {
-            color: '#595959'
+            color: '#52665D'
           },
           axisLine: {
             lineStyle: {
               width: 1,
-              color: '#dcdcdc'
+              color: '#CBD1C5'
             }
           }
         },
         yAxis: {
           type: 'value',
           axisLabel: {
-            color: '#595959'
+            color: '#52665D'
           },
           splitLine: {
             lineStyle: {
               type: 'dashed', // 线的类型
-              color: '#dcdcdc'
+              color: '#CBD1C5'
             }
           }
         },

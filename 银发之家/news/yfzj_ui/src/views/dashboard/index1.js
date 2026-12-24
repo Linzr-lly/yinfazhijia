@@ -194,7 +194,7 @@ export function constructInitDataset({
  */
 export function getLineChartDataSet({ borderColor }, data, time) {
   const dataSet = {
-    color: ['#4D8DFF', '#00B8A0'],
+    color: ['#984B34', '#183C34'],
     tooltip: {
       trigger: 'axis',
       formatter(params) {
@@ -218,7 +218,7 @@ export function getLineChartDataSet({ borderColor }, data, time) {
       data: time,
       boundaryGap: false,
       axisLabel: {
-        color: '#595959'
+        color: '#52665D'
       },
       axisLine: {
         lineStyle: {
@@ -230,7 +230,7 @@ export function getLineChartDataSet({ borderColor }, data, time) {
     yAxis: {
       type: 'value',
       axisLabel: {
-        color: '#595959'
+        color: '#52665D'
       },
       splitLine: {
         lineStyle: {
@@ -262,7 +262,7 @@ export function getLineChartDataSet({ borderColor }, data, time) {
  */
 export function getIncomeChartDataSet({ borderColor }, data, time) {
   const dataSet = {
-    color: ['#4D8DFF', '#00B8A0'],
+    color: ['#984B34', '#183C34'],
     tooltip: {
       trigger: 'axis',
       formatter(params) {
@@ -285,7 +285,7 @@ export function getIncomeChartDataSet({ borderColor }, data, time) {
       type: 'category',
       data: time,
       axisLabel: {
-        color: '#595959'
+        color: '#52665D'
       },
       axisLine: {
         lineStyle: {
@@ -297,7 +297,7 @@ export function getIncomeChartDataSet({ borderColor }, data, time) {
     yAxis: {
       type: 'value',
       axisLabel: {
-        color: '#595959'
+        color: '#52665D'
       },
       splitLine: {
         lineStyle: {
@@ -330,7 +330,7 @@ export function getIncomeChartDataSet({ borderColor }, data, time) {
  */
 export function getServeChartDataSet({ borderColor }, data, time) {
   const dataSet = {
-    color: ['#00B8A0'],
+    color: ['#183C34'],
     tooltip: {
       trigger: 'axis',
       formatter(params) {
@@ -354,7 +354,7 @@ export function getServeChartDataSet({ borderColor }, data, time) {
       data: time,
       boundaryGap: false,
       axisLabel: {
-        color: '#595959'
+        color: '#52665D'
       },
       axisLine: {
         lineStyle: {
@@ -366,7 +366,7 @@ export function getServeChartDataSet({ borderColor }, data, time) {
     yAxis: {
       type: 'value',
       axisLabel: {
-        color: '#595959'
+        color: '#52665D'
       },
       splitLine: {
         lineStyle: {
@@ -427,7 +427,7 @@ export function getOldPieChartDataSet({ textColor, containerColor }, data) {
               lineHeight: 46
             },
             name: {
-              color: '#909399',
+              color: '#52665D',
               fontSize: 14,
               lineHeight: 14
             }
@@ -444,7 +444,7 @@ export function getOldPieChartDataSet({ textColor, containerColor }, data) {
 // 床位数量
 export function getBedPieChartDataSet({ textColor, containerColor }, data) {
   return {
-    color: ['#d7f1ed', '#689FFF'],
+    color: ['#DEE7D9', '#52665D'],
     tooltip: {
       trigger: 'item',
       formatter: '{b}: {c} 个'
@@ -476,7 +476,7 @@ export function getBedPieChartDataSet({ textColor, containerColor }, data) {
               lineHeight: 46
             },
             name: {
-              color: '#909399',
+              color: '#52665D',
               fontSize: 14,
               lineHeight: 14
             }
@@ -493,7 +493,7 @@ export function getBedPieChartDataSet({ textColor, containerColor }, data) {
 // 服务数量
 export function getservePieChartDataSet({ textColor, containerColor }, data) {
   return {
-    color: ['#d7f1ed', '#ADA5EE'],
+    color: ['#DEE7D9', '#7E9B8A'],
     tooltip: {
       trigger: 'item',
       formatter: '{b}: {c} w笔'
@@ -527,7 +527,7 @@ export function getservePieChartDataSet({ textColor, containerColor }, data) {
               lineHeight: 46
             },
             name: {
-              color: '#909399',
+              color: '#52665D',
               fontSize: 14,
               lineHeight: 14
             }
@@ -544,7 +544,7 @@ export function getservePieChartDataSet({ textColor, containerColor }, data) {
 // 员工数量
 export function getStaffPieChartDataSet({ textColor, containerColor }, data) {
   return {
-    color: ['#d7f1ed', '#FFB056'],
+    color: ['#DEE7D9', '#E6B65C'],
     tooltip: {
       trigger: 'item',
       formatter: '{b}: {c} 人'
@@ -576,7 +576,7 @@ export function getStaffPieChartDataSet({ textColor, containerColor }, data) {
               lineHeight: 46
             },
             name: {
-              color: '#909399',
+              color: '#52665D',
               fontSize: 14,
               lineHeight: 14
             }
@@ -593,7 +593,7 @@ export function getStaffPieChartDataSet({ textColor, containerColor }, data) {
 // 收入金额
 export function getMoneyPieChartDataSet({ textColor, containerColor }, data) {
   return {
-    color: ['#d7f1ed', '#FE8585'],
+    color: ['#DEE7D9', '#984B34'],
     tooltip: {
       trigger: 'item',
       formatter: '{b}: {c} w元'
@@ -625,7 +625,7 @@ export function getMoneyPieChartDataSet({ textColor, containerColor }, data) {
               lineHeight: 46
             },
             name: {
-              color: '#909399',
+              color: '#52665D',
               fontSize: 14,
               lineHeight: 14
             }
@@ -643,7 +643,7 @@ export function getMoneyPieChartDataSet({ textColor, containerColor }, data) {
 // 老人等级分布
 export const getElderRankDistribution=(data)=> {
   return {
-    color: ['#47CBBA', '#9891df', '#8EBEF3', '#FFB057', '#FE6E6E'],
+    color: ['#183C34', '#52665D', '#7E9B8A', '#E6B65C', '#984B34'],
     tooltip: {
       trigger: 'item',
       formatter(params) {
@@ -690,7 +690,7 @@ export const getElderRankDistribution=(data)=> {
 export const getElderAgeDistribution=(data)=> {
   const xAxisData = ['60岁以下', '60-70岁', '71-80岁', '81-90岁', '90岁以上']
   return {
-    color: ['#27C2AE', '#FE6E6E'],
+    color: ['#183C34', '#984B34'],
     legend: {
       data: ['男', '女'],
       icon: 'circle',

@@ -75,7 +75,7 @@ const handleClick = (val) => {
     }
   }
   .el-step__line-inner{
-    border-color: #00b8a0 !important;
+    border-color: #183C34 !important;
   }
 .el-step__icon-inner{font-weight: normal;}
   // 1. 未完成步骤：灰框 + 灰色数字
@@ -97,19 +97,19 @@ const handleClick = (val) => {
   // 2. 已完成步骤（非当前激活）：绿框 + 绿对勾 + 绿色标题
   .completed-step:not(.current-active-step) {
     .el-step__head.is-success {
-      color: #00b8a0 !important; // 绿色
+      color: #183C34 !important; // 绿色
       .el-step__icon {
         background: url(@/assets/images/icon-tianwan.png) no-repeat !important;
         background-size: contain !important; // 绿框
         border: 0 none;
       }
       .el-step__icon-inner { // 绿对勾
-        color: #00b8a0 !important;
+        color: #183C34 !important;
         display: none;
       }
     }
     .el-step__title.is-success {
-      color: #00b8a0 !important; // 绿色标题
+      color: #183C34 !important; // 绿色标题
     }
   }
 
@@ -136,19 +136,19 @@ const handleClick = (val) => {
   }
   .completed-step{
     .el-step__head.is-wait {
-      color: #00b8a0 !important; // 绿色
+      color: #183C34 !important; // 绿色
       .el-step__icon {
         background: url(@/assets/images/icon-tianwan.png) no-repeat !important;
         background-size: contain !important; // 绿框
         border: 0 none;
       }
       .el-step__icon-inner { // 绿对勾
-        color: #00b8a0 !important;
+        color: #183C34 !important;
         display: none;
       }
     }
     .el-step__title.is-wait {
-      color: #00b8a0 !important; // 绿色标题
+      color: #183C34 !important; // 绿色标题
     }
   }
 

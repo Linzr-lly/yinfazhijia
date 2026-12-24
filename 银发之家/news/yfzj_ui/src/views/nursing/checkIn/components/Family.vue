@@ -272,7 +272,7 @@ defineExpose({
 .el-icon{
                     &.add {
                         margin-right: 10px; 
-                        color:#00b8a0;
+                        color:#183C34;
                     }
                     &.delete {
                         margin-right: 10px; 

@@ -5,6 +5,8 @@
 @import './sidebar.scss';
 @import './btn.scss';
 @import './ruoyi.scss';
+// 银发之家设计系统（VibeFather 养老社区模板 DESIGN 规范）
+@import './yfzj-theme.scss';
 
 body {
   height: 100%;
@@ -655,7 +657,7 @@ flex-grow:unset
   }
 }
 .tagCol1 {
-  color: #00b8a0;
+  color: #183C34;
 }
 .tagCol2 {
   color: #e34d59;
@@ -670,7 +672,7 @@ flex-grow:unset
   margin-right: 5px;
 }
 .tagBg1 {
-  background: #00b8a0;
+  background: #183C34;
 }
 .tagBg2 {
   background: #e34d59;
@@ -706,7 +708,7 @@ flex-grow:unset
   height: 100px;
 }
 .el-tooltip__trigger {
-  // color: #008d71;
+  // color: #984B34;
 }
 // 步骤条
 .details-steps {
@@ -727,7 +729,7 @@ flex-grow:unset
   }
   .el-step__title{
     &.is-success{
-      color: #00b8a0 !important;
+      color: #183C34 !important;
     }
   }
 
@@ -772,12 +774,12 @@ flex-grow:unset
     border-color: #42b983;
   }
   .custom-current-step .el-step__title {
-    color: #008d71 !important;
+    color: #984B34 !important;
     font-size: 16px;
 
     transition: all 0.3s ease;
     &:hover {
-      color: #00b8a0;
+      color: #183C34;
     }
   }
   .el-step.is-horizontal .el-step__line {
@@ -1035,7 +1037,7 @@ flex-grow:unset
       }
       .el-step__head.is-wait,
       .el-step__title.is-wait {
-        color: #00b8a0;
+        color: #183C34;
         font-weight: normal;
         .el-step__icon {
           border-color: #333;
@@ -1053,7 +1055,7 @@ flex-grow:unset
         }
       }
       .el-step__title.is-success {
-color: #00b8a0;
+color: #183C34;
       }
     }
     &.stepErr {

@@ -19,7 +19,8 @@
 | 后端 | Spring Boot 3.5.0、JDK 17、Spring AI 1.1.8、MyBatis-Plus、Spring Security + JWT、Maven 多模块 |
 | 数据 | MySQL 8（业务 + FULLTEXT ngram 切片表）、Redis 6379（业务缓存）、Redis Stack 6378（向量库） |
 | 大模型 | 阿里云百炼 OpenAI 兼容模式（qwen 对话 + text-embedding） |
-| 前端 | Vue 3.4、Element Plus、Vite 5、Pinia、SSE 流式渲染 |
+| 前端（后台） | Vue 3.4、Element Plus、Vite 5、Pinia、SSE 流式渲染 |
+| 前端（门户） | Vite 6、React 19、TypeScript、Tailwind CSS 4、Motion、自托管中文字体子集（纯静态） |
 | 工程 | Docker（隔离网络 `xhzb-net`）、Git |
 
 ## 仓库结构
@@ -34,8 +35,9 @@
     │   │   ├── xhzb-admin/       # 启动模块 + 配置 + 评测测试
     │   │   ├── xhzb-nursing-platform/  # 核心业务 + RAG 模块
     │   │   └── sql/              # 数据库脚本（xhzb.sql、knowledge_chunk.sql）
-    │   └── yfzj_ui/              # 前端（Vue3 + Vite）
-    ├── 毕设交付/                  # 开题报告、每周改造说明、本地环境说明
+    │   ├── yfzj_ui/              # 后台前端（Vue3 + Vite + Element Plus）
+    │   └── yfzj_portal/          # 独立养老社区门户（React 19 + Vite 6 + Tailwind 4，纯静态）
+    ├── 毕设交付/                  # 开题报告、每周改造说明、前端效果截图、本地环境说明
     └── 校招项目交付/              # 简历版 README、四周落地清单
 ```
 
@@ -84,10 +86,15 @@ cd 银发之家/news/yfzj
 mvn -DskipTests clean package
 java -jar xhzb-admin/target/xhzb-admin.jar
 
-# 前端
+# 后台前端
 cd 银发之家/news/yfzj_ui
 npm install
 npm run dev
+
+# 独立养老社区门户（纯静态，无需后端）
+cd 银发之家/news/yfzj_portal
+npm install
+npm run dev          # 或 npm run build 后发布 dist/
 ```
 
 首次启动会自动创建向量索引 `xhzb-kb-index`；若修改过索引字段定义，需先在 Redis 6378 执行 `FT.DROPINDEX xhzb-kb-index DD` 再重启，并重新上传知识文档。
@@ -120,6 +127,8 @@ python 银发之家/毕设交付/压测/load_test.py --base-url http://localhost
 - [第四周改造说明（评测、压测与答辩材料）](银发之家/毕设交付/第四周改造说明.md)
 - [论文实验与图表（数据填写指南）](银发之家/毕设交付/论文实验与图表.md)
 - [答辩提纲与讲稿](银发之家/毕设交付/答辩提纲与讲稿.md)
+- [前端设计改造说明（VibeFather 门户 + 后台视觉统一）](银发之家/毕设交付/前端设计改造说明.md)
+- [前端效果截图（15 张）](银发之家/毕设交付/前端效果截图/)
 
 ## 版本规划
 
@@ -129,8 +138,12 @@ python 银发之家/毕设交付/压测/load_test.py --base-url http://localhost
 | v0.3.0 | Agent 化：Function Calling 业务工具扩展 | ✅ 已完成 |
 | v0.4.0 | 评测集 v2、示例知识库、压测脚本、论文与答辩材料 | ✅ 已完成 |
 | v0.4.1 | 真实 API 全量实测、实验数据归档与问题修复 | ✅ 已完成 |
+| v0.4.2 | 仓库目录更名（星海智伴→银发之家，xhzb→yfzj） | ✅ 已完成 |
+| v0.4.3 | 前后端联调修复（OSS 无凭证启动降级） | ✅ 已完成 |
+| v0.5.0 | 前端设计改造：VibeFather 独立门户 + 后台设计系统统一 | ✅ 已完成 |
 
 ## 说明
 
 - 项目基于 RuoYi-Vue 3.9.0 二次开发，遵循原项目 MIT 协议；业务系统骨架来自原项目，AI 问答模块的设计与实现为本文增量工作。
+- 独立门户基于 VibeFather 模板 `senior-living-community-website` 构建，模板遵循 CC BY-NC 4.0（非商业使用），仅用于毕业设计演示；素材许可见 `银发之家/news/yfzj_portal/ASSETS.md`。
 - 仓库中的 SQL 数据为课程/测试数据，不包含真实老人个人信息。

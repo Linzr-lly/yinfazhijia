@@ -59,7 +59,7 @@ const setOption = () => {
   let option = null;
   nextTick(() => {
     option = {
-      color: ['#4D8DFF', '#00B8A0'],
+      color: ['#984B34', '#183C34'],
       tooltip: {
         trigger: 'axis',
         formatter(params) {
@@ -76,7 +76,7 @@ const setOption = () => {
         right: '20px',
         top: '0',
         textStyle: {
-          color: '#595959',
+          color: '#52665D',
         },
       },
       grid: {
@@ -91,19 +91,19 @@ const setOption = () => {
         data: baseTime.value,
         boundaryGap: false,
         axisLabel: {
-          color: '#595959',
+          color: '#52665D',
         },
         axisLine: {
           lineStyle: {
             width: 1,
-            color: '#dcdcdc',
+            color: '#CBD1C5',
           },
         },
       },
       yAxis: {
         type: 'value',
         axisLabel: {
-          color: '#595959',
+          color: '#52665D',
         },
         // nameGap: 15, // 坐标轴名称与轴线间距离
         // min: 0,
@@ -111,7 +111,7 @@ const setOption = () => {
         splitLine: {
           lineStyle: {
             type: 'dashed', // 线的类型
-            color: '#dcdcdc',
+            color: '#CBD1C5',
           },
         },
       },

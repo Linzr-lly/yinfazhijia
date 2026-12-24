@@ -17,7 +17,7 @@
           <span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">{{ item.name }}</span>
           <span v-if="!isTempId(item.id)" @click.stop="handleDelete(item.id)" style="margin-left:8px;cursor:pointer;display:flex;align-items:center;">
             <svg width="14" height="14" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M320 896c0 35.2 28.8 64 64 64h256c35.2 0 64-28.8 64-64V320H320v576zm576-704h-192l-32-64H352l-32 64H128v64h768v-64z" fill="#f56c6c"/>
+              <path d="M320 896c0 35.2 28.8 64 64 64h256c35.2 0 64-28.8 64-64V320H320v576zm576-704h-192l-32-64H352l-32 64H128v64h768v-64z" fill="#984B34"/>
             </svg>
           </span>
         </li>
@@ -393,7 +393,7 @@ const handleDelete = async (chatId) => {
   width: 100%;
   padding: 0.75em 0;
   margin-bottom: 1em;
-  background: #007cf0;
+  background: #183C34;
   color: #fff;
   border: none;
   border-radius: 0.5em;
@@ -406,7 +406,7 @@ const handleDelete = async (chatId) => {
   background: #005fa3;
 }
 .history-item.active {
-  background: #e6f0fd;
+  background: #DEE7D9;
   font-weight: bold;
 }
 
@@ -431,7 +431,7 @@ const handleDelete = async (chatId) => {
   transition: background 0.2s;
 }
 .history-item:hover {
-  background: #e6f0fd;
+  background: #DEE7D9;
 }
 .ai-chat-simple {
   flex: 1;
@@ -475,7 +475,7 @@ const handleDelete = async (chatId) => {
   /* 内容区域样式 */
 }
 .message.user .content {
-  background: #e6f0fd;
+  background: #DEE7D9;
   color: #222;
   border-radius: 1.0em 0.2em 1.0em 1.25em; /* 放大圆角 */
   padding: 0.50em 1.2em; /* 放大气泡内边距 */
@@ -488,7 +488,7 @@ const handleDelete = async (chatId) => {
   font-size: 16px;
 }
 .message.user .role {
-  color: #007CF0;
+  color: #183C34;
   font-weight: bold;
   margin-left: 0.5em;
   margin-right: 0;
@@ -512,7 +512,7 @@ const handleDelete = async (chatId) => {
   flex: 1;
 }
 .message.assistant .role {
-  color: #ff9800;
+  color: #984B34;
   font-weight: bold;
   margin-right: 0;
   flex-shrink: 0;
@@ -521,7 +521,7 @@ const handleDelete = async (chatId) => {
   display: flex;
   gap: 0.5rem; /* 放大间距 */
   align-items: flex-end;
-  background: #fafbfc;
+  background: #F8F6EF;
   padding: 1.5rem 2rem; /* 放大内边距 */
   border-top: 1px solid #eee;
 }
@@ -543,7 +543,7 @@ textarea {
   height: 3rem;
   border: none;
   border-radius: 0.75rem;
-  background: #007CF0;
+  background: #183C34;
   color: #fff;
   font-weight: bold;
   font-size: 1.1rem;
@@ -551,7 +551,7 @@ textarea {
   transition: background 0.2s;
 }
 .send-button:disabled {
-  background: #ccc;
+  background: #CBD1C5;
   cursor: not-allowed;
 }
 .dark .chat-main {
@@ -565,11 +565,11 @@ textarea {
   border-top: 1px solid #333; */
 }
 .dark textarea {
-  background: #f3f3f3;
+  background: #F3F1E8;
   color: #000;
 }
 .dark textarea::placeholder{
-  color:#ccc;
+  color:#8B9A93;
 }
 .ai-logo {
   width: 24px;
@@ -593,7 +593,7 @@ font-size:16px;
   text-align: left;
 }
 .content th {
-  background: #f6f8fa;
+  background: #F3F1E8;
   font-weight: bold;
 }
 .sources {
@@ -611,7 +611,7 @@ font-size:16px;
   margin-bottom: 0.35em;
   padding: 0.35em 0.6em;
   border-radius: 6px;
-  background: rgba(0, 124, 240, 0.06);
+  background: rgba(24, 60, 52, 0.06);
   border: 1px solid rgba(0, 124, 240, 0.16);
 }
 .source-item summary {
@@ -620,7 +620,7 @@ font-size:16px;
   outline: none;
 }
 .source-index {
-  color: #007cf0;
+  color: #183C34;
   font-weight: 600;
   margin-right: 0.3em;
 }
@@ -641,7 +641,7 @@ font-size:16px;
   opacity: 0.9;
 }
 .preview-area {
-  background: #f6f8fa;
+  background: #F3F1E8;
   border-top: 1px solid #e0e0e0;
   padding: 1.2em 2em 1.2em 2em;
   margin: 0;
@@ -649,7 +649,7 @@ font-size:16px;
 .preview-title {
   font-weight: bold;
   margin-bottom: 0.5em;
-  color: #007cf0;
+  color: #183C34;
 }
 .preview-content {
   font-size: 1em;
@@ -658,7 +658,7 @@ font-size:16px;
 <style>
 @import 'highlight.js/styles/github.css';
 .preview-content pre {
-  background: #f6f8fa;
+  background: #F3F1E8;
   padding: 1em;
   border-radius: 6px;
   overflow-x: auto;
